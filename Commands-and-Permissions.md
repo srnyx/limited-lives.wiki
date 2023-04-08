@@ -2,7 +2,7 @@
 
 | Command                        | Description                                  | Permission            |
 |:-------------------------------|:---------------------------------------------|:----------------------|
-| `/lives [<player>]`            | View the number of lives a player has        | `limitedlives.get`    |
+| `/lives [<player>]`            | View the number of lives a player has        | `limitedlives.lives`  |
 | `/lifereload`                  | Reloads the config, messages, and data files | `limitedlives.reload` |
 | `/setlives [<int>] [<player>]` | Sets a player's current number of lives      | `limitedlives.set`    |
 
