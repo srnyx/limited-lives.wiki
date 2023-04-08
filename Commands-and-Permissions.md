@@ -10,6 +10,6 @@
 
 | Permission            | Description                            | Default |
 |:----------------------|:---------------------------------------|:--------|
-| `limitedlives.get`    | Allows the player to use `/lives`      | `op`    |
+| `limitedlives.lives`  | Allows the player to use `/lives`      | `op`    |
 | `limitedlives.reload` | Allows the player to use `/lifereload` | `op`    |
 | `limitedlives.set`    | Allows the player to use `/setlives`   | `op`    |
