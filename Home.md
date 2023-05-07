@@ -9,3 +9,4 @@ If you see something that should be changed, please [open an issue](https://gith
 - **[[Commands and Permissions]]**
   - [[Commands|Commands and Permissions#commands]]
   - [[Permissions|Commands and Permissions#permissions]]
+- **[[Placeholders]]**
