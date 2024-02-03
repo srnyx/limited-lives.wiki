@@ -10,7 +10,7 @@
 [issuesImg]: https://img.shields.io/github/issues/srnyx/limited-lives?color=ffa500&label=Issues&logo=github&logoColor=ffa500
 [issues]: https://github.com/srnyx/limited-lives/issues
 
-[starsImg]: https://img.shields.io/github/stars/srnyx/limited-lives?color=ffff00&label=Stars&logo=github&logoColor=ffff00
+[starsImg]: https://img.shields.io/github/stars/srnyx/limited-lives?style=flat&color=ffff00&label=Stars&logo=github&logoColor=ffff00
 [stars]: https://github.com/srnyx/limited-lives/stargazers
 
 > © 2023 **[srnyx](https://srnyx.com)**  
