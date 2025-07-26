@@ -12,7 +12,7 @@
 | `/lives add <lives> <player>` | Add lives to someone else | `limitedlives.add.other` |
 | `/lives remove <lives>` | Remove lives from yourself | `limitedlives.remove.other` |
 | `/lives remove <lives> <player>` | Remove lives from someone else | `limitedlives.remove.other` |
-| `/lives withdraw <lives>` | Withdraw lives from yourself as items | `limitedlives.withdraw.other` |
+| `/lives withdraw <lives>` | Withdraw lives from yourself as items | `limitedlives.withdraw` |
 | `/lives withdraw <lives> <player>` | Withdraw someone else's lives as items | `limitedlives.withdraw.other` |
 | `/lives give <lives> <player>` | Transfer X lives from yourself to someone else | `limitedlives.give` |
 
