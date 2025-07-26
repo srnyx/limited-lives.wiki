@@ -8,11 +8,11 @@
 | `/lives get <player>` | Get another player's amount of lives left | `limitedlives.get.other` |
 | `/lives set <lives>` | Set your own lives | `limitedlives.set.self` |
 | `/lives set <lives> <player>` | Set someone else's lives | `limitedlives.set.other` |
-| `/lives add <lives>` | Add lives to yourself | `limitedlives.add.other` |
+| `/lives add <lives>` | Add lives to yourself | `limitedlives.add.self` |
 | `/lives add <lives> <player>` | Add lives to someone else | `limitedlives.add.other` |
-| `/lives remove <lives>` | Remove lives from yourself | `limitedlives.remove.other` |
+| `/lives remove <lives>` | Remove lives from yourself | `limitedlives.remove.self` |
 | `/lives remove <lives> <player>` | Remove lives from someone else | `limitedlives.remove.other` |
-| `/lives withdraw <lives>` | Withdraw lives from yourself as items | `limitedlives.withdraw` |
+| `/lives withdraw <lives>` | Withdraw lives from yourself as items | `limitedlives.withdraw.self` |
 | `/lives withdraw <lives> <player>` | Withdraw someone else's lives as items | `limitedlives.withdraw.other` |
 | `/lives give <lives> <player>` | Transfer X lives from yourself to someone else | `limitedlives.give` |
 
