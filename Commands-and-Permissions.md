@@ -20,7 +20,7 @@
 
 | Permission                    | Description                                              | Default |
 |:------------------------------|:---------------------------------------------------------|:--------|
-| `limitedlives.bypass`         | Bypass losing lives (so won't lose any lives)            | `false` |
+| `limitedlives.bypass`         | Player will bypass the lives system (i.e. infinite lives) | `false` |
 | `limitedlives.max.#`          | Gives the player their own specific max lives            | `false` |
 | `limitedlives.reload`         | Allows the player to use `/lifereload`                   | `op`    |
 | `limitedlives.convert`        | Allows the player to use `/lives convert`                | `op`    |
