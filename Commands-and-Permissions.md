@@ -20,6 +20,8 @@
 
 | Permission                    | Description                                              | Default |
 |:------------------------------|:---------------------------------------------------------|:--------|
+| `limitedlives.bypass`         | Bypass losing lives (so won't lose any lives)            | `false` |
+| `limitedlives.max.#`          | Gives the player their own specific max lives            | `false` |
 | `limitedlives.reload`         | Allows the player to use `/lifereload`                   | `op`    |
 | `limitedlives.convert`        | Allows the player to use `/lives convert`                | `op`    |
 | `limitedlives.get.self`       | Allows the player to use `/lives get` on themselves      | `op`    |
@@ -33,4 +35,3 @@
 | `limitedlives.withdraw.self`  | Allows the player to use `/lives withdraw` on themselves | `op`    |
 | `limitedlives.withdraw.other` | Allows the player to use `/lives withdraw` on others     | `op`    |
 | `limitedlives.give`           | Allows the player to use `/lives give`                   | `op`    |
-| `limitedlives.max.#`          | Gives the player their own specific max lives            | `false` |
